@@ -79,6 +79,7 @@ h4 {
 }
 .wrapper {
   display: flex;
+  justify-content: center;
   flex-wrap: wrap;
   gap: 25px;
 }
